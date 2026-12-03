@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GMB Luxury Management</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f8f6f1;color:#183c32}
+header{padding:25px 6%;display:flex;justify-content:space-between;align-items:center;background:#f8f6f1}
+.logo{font-family:Georgia,serif;font-size:27px;letter-spacing:3px}
+.logo small{display:block;font:10px Arial;letter-spacing:3px}
+nav a{margin-left:20px;text-decoration:none;color:#183c32;font-size:12px}
+.hero{min-height:650px;background:linear-gradient(90deg,#10291ee8,#10291e30),url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1800') center/cover;display:flex;align-items:center;padding:8%;color:white}
+.hero h1{font:75px Georgia;max-width:750px;line-height:1.05;margin:25px 0}
+.hero h1 span{color:#c3a46b}
+.hero p{max-width:500px;line-height:1.8;margin-bottom:30px}
+.btn{display:inline-block;background:#c3a46b;color:#183c32;padding:15px 25px;text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:1px}
+section{padding:90px 8%}
+h2{font:50px Georgia;margin:15px 0 25px}
+.eyebrow{color:#b3945c;font-size:11px;letter-spacing:3px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover}
+p{line-height:1.8;color:#777}
+.services{background:#eee8dc;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:40px}
+.card{background:#f4efe5;padding:30px 20px;min-height:200px;text-align:left}
+.card h3{font:24px Georgia;margin:15px 0}
+.card span{color:#b3945c}
+.why{background:#183c32;color:white}
+.why h2{color:white}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:40px}
+.why-grid h3{font:24px Georgia;margin:12px 0;color:#c3a46b}
+.contact{background:#eee8dc}
+form{max-width:750px;margin-top:30px}
+input,select,textarea{width:100%;padding:14px;margin:8px 0 18px;border:1px solid #ccc;background:white;font:14px Arial}
+label{font-size:12px;font-weight:bold}
+textarea{height:120px}
+button{border:0;cursor:pointer}
+footer{background:#122c24;color:white;padding:55px 8%}
+footer h2{font-size:30px;color:#c3a46b}
+footer p{color:#ccc}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#218c5a;color:white;padding:18px;border-radius:50%;text-decoration:none}
+@media(max-width:750px){
+nav{display:none}
+.hero h1{font-size:49px}
+.about{grid-template-columns:1fr}
+.grid{grid-template-columns:1fr 1fr}
+.why-grid{grid-template-columns:1fr}
+section{padding:65px 6%}
+}
+@media (max-width: 900px) { 
+img { 
+   max-width: 100%;
+   height: auto;
+}
+
+.table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+}	
+
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">GMB<small>LUXURY MANAGEMENT</small></div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#services">SERVICES</a>
+<a href="#why">WHY GMB</a>
+<a href="#contact">CONTACT</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div>
+<div class="eyebrow">LUXURY PROPERTY MANAGEMENT · NORTH CORFU</div>
+<h1>Your Property,<br><span>Perfectly Managed.</span></h1>
+<p>Exceptional property care, luxury concierge services and tailored solutions for owners who expect more.</p>
+<a class="btn" href="#contact">LET'S DISCUSS YOUR PROPERTY</a>
+</div>
+</div>
+
+<section id="about">
+<div class="about">
+<div>
+<div class="eyebrow">ABOUT GMB</div>
+<h2>A Partnership Built on Trust.</h2>
+<p>GMB Luxury Management is your trusted local partner in North Corfu, delivering personalised property care with international standards of service.</p>
+<br>
+<p>From luxury concierge and asset management to construction, maintenance and real estate services, we bring all your property requirements together.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000" alt="Luxury Mediterranean villa">
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="eyebrow">WHAT WE DO</div>
+<h2>Our Services</h2>
+<p>Complete property solutions under one roof.</p>
+<div class="grid">
+<div class="card"><span>01</span><h3>Luxury Concierge & Asset Management</h3><p>Personalised property care and management.</p></div>
+<div class="card"><span>02</span><h3>Construction & Renovation</h3><p>Construction, improvements and renovations.</p></div>
+<div class="card"><span>03</span><h3>Real Estate Services</h3><p>Property buying, selling and investment assistance.</p></div>
+<div class="card"><span>04</span><h3>Energy Optimization</h3><p>Improving property energy efficiency.</p></div>
+<div class="card"><span>05</span><h3>Emergency Support</h3><p>Extended-hours emergency assistance.</p></div>
+<div class="card"><span>06</span><h3>Pool & Jacuzzi</h3><p>Professional pool and jacuzzi maintenance.</p></div>
+<div class="card"><span>07</span><h3>Gardening & Outdoor Care</h3><p>Garden and outdoor space maintenance.</p></div>
+<div class="card"><span>08</span><h3>All-Year Maintenance</h3><p>Ongoing care throughout the year.</p></div>
+</div>
+</section>
+
+<section class="why" id="why">
+<div class="eyebrow">THE GMB DIFFERENCE</div>
+<h2>Why Choose GMB?</h2>
+<div class="why-grid">
+<div><h3>Personalised Care</h3><p>Solutions designed around your property.</p></div>
+<div><h3>Local Expertise</h3><p>Knowledge and experience in North Corfu.</p></div>
+<div><h3>Complete Services</h3><p>Everything your property needs in one place.</p></div>
+<div><h3>Reliable Communication</h3><p>Dependable communication and support.</p></div>
+<div><h3>Attention to Detail</h3><p>Quality and care in every detail.</p></div>
+<div><h3>Tailored Solutions</h3><p>Flexible services for every property owner.</p></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="eyebrow">GET IN TOUCH</div>
+<h2>Let's Discuss Your Property.</h2>
+<p>Tell us about your property and how we can help.</p>
+<form id="contactForm">
+<label>Full Name *</label>
+<input id="name" required placeholder="Your full name">
+<label>Email Address *</label>
+<input id="email" type="email" required placeholder="Your email">
+<label>Telephone</label>
+<input id="phone" placeholder="Your telephone number">
+<label>Property Location</label>
+<input id="location" placeholder="Property location">
+<label>Property Type</label>
+<select id="type">
+<option>Luxury Villa</option>
+<option>Holiday Home</option>
+<option>Apartment</option>
+<option>Other</option>
+</select>
+<label>Service Required</label>
+<select id="service">
+<option>Luxury Concierge & Asset Management</option>
+<option>Construction & Renovation</option>
+<option>Real Estate Services</option>
+<option>Energy Optimization</option>
+<option>Emergency Support</option>
+<option>Pool & Jacuzzi Maintenance</option>
+<option>Gardening & Outdoor Care</option>
+<option>All-Year Maintenance</option>
+</select>
+<label>Message</label>
+<textarea id="message" placeholder="Tell us more..."></textarea>
+<button class="btn" type="submit">PREPARE MY ENQUIRY</button>
+</form>
+<div id="sendLinks" style="display:none;margin-top:20px">
+<a class="btn" id="emailLink">SEND EMAIL</a>
+<a class="btn" id="waLink" style="background:#218c5a;color:white">SEND WHATSAPP</a>
+</div>
+</section>
+
+<footer>
+<h2>GMB LUXURY MANAGEMENT</h2>
+<p>Your trusted luxury property management partner in North Corfu, Greece.</p>
+<br>
+<p>Telephone: +30 698 208 2791</p>
+<p>WhatsApp: +30 698 208 2791</p>
+<p>Email: gmbmanagement22@yahoo.com</p>
+<p>Monday–Sunday: 09:00–18:00</p>
+<p>© 2026 GMB Luxury Management. All rights reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/306982082791?text=Hello%2C%20I'm%20interested%20in%20your%20luxury%20property%20management%20services%20in%20North%20Corfu.%20I'd%20like%20to%20discuss%20my%20property%20with%20GMB." target="_blank">WA</a>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit',function(e){
+e.preventDefault();
+const fields=['name','email','phone','location','type','service','message'];
+const body=fields.map(id=>id.toUpperCase()+': '+document.getElementById(id).value).join('\n');
+document.getElementById('emailLink').href='mailto:gmbmanagement22@yahoo.com?subject='+encodeURIComponent('GMB Website Enquiry')+'&body='+encodeURIComponent(body);
+document.getElementById('waLink').href='https://wa.me/306982082791?text='+encodeURIComponent('Hello GMB, I would like to enquire:\n\n'+body);
+document.getElementById('sendLinks').style.display='flex';
+});
+</script>
+
+<p style="bottom: 10px; right: 10px; position: absolute;"><a href="https://wordtohtml.net/?utm_source=wth_free_doc_conversion_link&utm_medium=external" target="_blank" style="font-size:11px; color: #d0d0d0">Converted to HTML with WordToHTML.net</a><span style="font-size:11px; color: #d0d0d0"> | </span><a href="https://documentconverter.pro/?utm_source=wth_free_doc_conversion_link&utm_medium=external" target="_blank" style="font-size:11px; color: #d0d0d0">Document Converter for Windows</a></p>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4581d6a58cf94e929fad52deda295622","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
